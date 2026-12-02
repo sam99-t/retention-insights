@@ -1,0 +1,36 @@
+{
+ "title": "Top 5 indicators (LR)",
+ "description": "Team 09 notebook, cell 38 and p2p_results.json: permutation importance ranking of the selected Logistic Regression on the validation set (n = 885).",
+ "rows": [
+  {
+   "rank": 1,
+   "feature": "Curricular units 2nd sem (approved)",
+   "plain": "Courses passed in the second semester",
+   "group": "Academic progress"
+  },
+  {
+   "rank": 2,
+   "feature": "First Semester Approval Rate",
+   "plain": "Share of first-semester courses passed (team-engineered)",
+   "group": "Academic progress"
+  },
+  {
+   "rank": 3,
+   "feature": "Curricular units 2nd sem (enrolled)",
+   "plain": "Courses enrolled in during the second semester",
+   "group": "Course load"
+  },
+  {
+   "rank": 4,
+   "feature": "Tuition fees up to date",
+   "plain": "Whether tuition payments are current",
+   "group": "Financial"
+  },
+  {
+   "rank": 5,
+   "feature": "Curricular units 2nd sem (evaluations)",
+   "plain": "Course evaluations (exams/assessments) attempted in the second semester",
+   "group": "Engagement"
+  }
+ ]
+}

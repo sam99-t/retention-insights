@@ -1,0 +1,16 @@
+{
+ "title": "Dropout rate by tuition status",
+ "description": "Dropout rates: notebook cell 8 chart labels (86.6% and 24.7%; the poster text rounds to 86%). Student counts are DERIVED ESTIMATES, not verified: the notebook does not print them; 3,896 = mean of 'Tuition fees up to date' (0.880651) × 4,424, and 528 = 4,424 − 3,896.",
+ "rows": [
+  {
+   "status": "Not up to date",
+   "dropout_rate": 86.6,
+   "students": 528
+  },
+  {
+   "status": "Up to date",
+   "dropout_rate": 24.7,
+   "students": 3896
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "LR feature-count tuning",
+ "description": "Team 09 notebook, cell 23 (grid search over SelectKBest k, stratified 5-fold CV on the training set, n = 2,654). k = 20 selected.",
+ "rows": [
+  {
+   "k": "10",
+   "f1": 0.6755,
+   "sd": 0.0129,
+   "acc": 0.7174,
+   "prec": 0.847,
+   "rec": 0.6682
+  },
+  {
+   "k": "20",
+   "f1": 0.7027,
+   "sd": 0.018,
+   "acc": 0.7415,
+   "prec": 0.8646,
+   "rec": 0.6787
+  },
+  {
+   "k": "30",
+   "f1": 0.697,
+   "sd": 0.0185,
+   "acc": 0.7363,
+   "prec": 0.8575,
+   "rec": 0.6787
+  },
+  {
+   "k": "all",
+   "f1": 0.7026,
+   "sd": 0.0164,
+   "acc": 0.7453,
+   "prec": 0.8183,
+   "rec": 0.7198
+  }
+ ]
+}

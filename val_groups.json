@@ -1,0 +1,897 @@
+{
+ "title": "Validation set: actual vs predicted (n = 885)",
+ "description": "Counts of students by actual and predicted outcome, overall and by subgroup, from p2p_scored_rows.csv (selected Logistic Regression on the 885-student validation set). Only counts are included, not individual rows.",
+ "rows": [
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 187
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 67
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 30
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 22
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 111
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 26
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 6
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 70
+  },
+  {
+   "group_id": "g0",
+   "dimension": "All validation students",
+   "level": "All",
+   "group_n": 885,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 366
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 98
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 67
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 28
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 13
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 111
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 25
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 1
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 70
+  },
+  {
+   "group_id": "g1",
+   "dimension": "Tuition status",
+   "level": "Up to date",
+   "group_n": 779,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 366
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 89
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 0
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 2
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 9
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 0
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 1
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 5
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 0
+  },
+  {
+   "group_id": "g2",
+   "dimension": "Tuition status",
+   "level": "Not up to date",
+   "group_n": 106,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 0
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 9
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 4
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 14
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 0
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 10
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 11
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 1
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 7
+  },
+  {
+   "group_id": "g3",
+   "dimension": "Scholarship",
+   "level": "Scholarship holder",
+   "group_n": 198,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 142
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 178
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 63
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 16
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 22
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 101
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 15
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 5
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 63
+  },
+  {
+   "group_id": "g4",
+   "dimension": "Scholarship",
+   "level": "No scholarship",
+   "group_n": 687,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 224
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 50
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 8
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 4
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 6
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 17
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 0
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 2
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 6
+  },
+  {
+   "group_id": "g5",
+   "dimension": "Debt status",
+   "level": "Debtor",
+   "group_n": 108,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 15
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 137
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 59
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 26
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 16
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 94
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 26
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 4
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 64
+  },
+  {
+   "group_id": "g6",
+   "dimension": "Debt status",
+   "level": "Not a debtor",
+   "group_n": 777,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 351
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 138
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 12
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 0
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 11
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 22
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 0
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 0
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 1
+  },
+  {
+   "group_id": "g7",
+   "dimension": "First-semester courses passed",
+   "level": "Passed under 50%",
+   "group_n": 184,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 0
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 39
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 45
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 7
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 10
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 74
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 12
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 3
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 43
+  },
+  {
+   "group_id": "g8",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 50% to 99%",
+   "group_n": 329,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 96
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 5
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 4
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 21
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 1
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 12
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 13
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 3
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 16
+  },
+  {
+   "group_id": "g9",
+   "dimension": "First-semester courses passed",
+   "level": "Passed 100%",
+   "group_n": 340,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 265
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Dropout",
+   "predicted": "Dropout",
+   "students": 5
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Dropout",
+   "predicted": "Enrolled",
+   "students": 6
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Dropout",
+   "predicted": "Graduate",
+   "students": 2
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Enrolled",
+   "predicted": "Dropout",
+   "students": 0
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Enrolled",
+   "predicted": "Enrolled",
+   "students": 3
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Enrolled",
+   "predicted": "Graduate",
+   "students": 1
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Graduate",
+   "predicted": "Dropout",
+   "students": 0
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Graduate",
+   "predicted": "Enrolled",
+   "students": 10
+  },
+  {
+   "group_id": "g10",
+   "dimension": "First-semester courses passed",
+   "level": "No first-semester enrollment",
+   "group_n": 32,
+   "actual": "Graduate",
+   "predicted": "Graduate",
+   "students": 5
+  }
+ ]
+}

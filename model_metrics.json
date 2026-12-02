@@ -1,0 +1,34 @@
+{
+ "title": "Model comparison, 5-fold CV",
+ "description": "Team 09 notebook, cell 31 (model comparison table); matches the poster. Mean of stratified 5-fold cross-validation on the training set (n = 2,654). LR: SelectKBest k = 20, class_weight = balanced. RF: 200 trees, max_depth = None, min_samples_leaf = 1.",
+ "rows": [
+  {
+   "metric": "Macro F1",
+   "key": "macro_f1",
+   "lr": 0.7027,
+   "rf": 0.6847,
+   "diff": -0.018
+  },
+  {
+   "metric": "Accuracy",
+   "key": "accuracy",
+   "lr": 0.7415,
+   "rf": 0.7736,
+   "diff": 0.0321
+  },
+  {
+   "metric": "Dropout precision",
+   "key": "dropout_precision",
+   "lr": 0.8646,
+   "rf": 0.8193,
+   "diff": -0.0453
+  },
+  {
+   "metric": "Dropout recall",
+   "key": "dropout_recall",
+   "lr": 0.6787,
+   "rf": 0.7714,
+   "diff": 0.0927
+  }
+ ]
+}
