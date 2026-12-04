@@ -193,6 +193,28 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
 .rd-warn { color: var(--color-warn); font-size: var(--cds-font-size-caption); margin-top: 4px; }
 .rd-controls { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
 .rd-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.rd-tabs { flex-wrap: wrap; overflow-x: visible; }
+.rd-q3 { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.rd-q { position: relative; }
+.rd-q-num { width: 34px; height: 34px; border-radius: 50%; background: var(--color-fg); color: var(--color-bg); display: flex; align-items: center; justify-content: center; font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-heading); }
+.rd-goto { appearance: none; align-self: flex-start; margin-top: auto; background: none; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); cursor: pointer; }
+.rd-goto:hover { border-color: var(--color-fg); }
+.rd-goto-inline { border: 0; padding: 0; text-decoration: underline; font-size: inherit; color: inherit; margin: 0; }
+.rd-limits { border: 2px solid var(--color-warn); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); background: var(--color-panel); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.rd-limits li { margin-bottom: 4px; }
+.rd-decide { margin: 0; font-size: var(--cds-font-size-body); line-height: 1.5; }
+.rd-limits .rd-decide { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-sm); }
+.rd-preds { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.rd-pred-head { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
+.rd-pred-head .rd-sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; }
+.rd-pred-stat { font-variant-numeric: tabular-nums; line-height: 1.3; }
+.rd-pred-stat .rd-big2 { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); }
+.rd-pred-use { margin: auto 0 0; padding-top: var(--cds-gap-sm); border-top: 1px solid var(--color-border-line); font-size: var(--cds-font-size-caption); line-height: 1.45; }
+.rd-explain td:first-child { min-width: 180px; }
+.rd-explain td { line-height: 1.45; }
+.rd-supports { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.rd-support-icon { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--color-border-line); display: flex; align-items: center; justify-content: center; font-size: 16px; color: var(--color-fg-muted); }
+.rd-related { margin-top: auto; font-style: italic; }
 @media (max-width: 520px) { .rd dl.rd-gloss { grid-template-columns: 1fr; } }
 @media print { .rd-tabs { display: none; } .rd-section { break-before: page; } .rd-section:first-of-type { break-before: auto; } }
 
@@ -205,7 +227,7 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
   <header class="rd-head" id="header">
     <div class="rd-eyebrow">QM 47400 · Team 09 · Poster to Product</div>
     <h1 class="rd-title">Retention Insights for Advisors</h1>
-    <p class="rd-lede">Which students may need extra academic support? Our two models make a clear tradeoff. <b>Random Forest</b> finds more of the students who eventually dropped out (<span data-draw="num" data-source="metric_pct" data-field="rf" data-where="key=dropout_recall" data-fmt="pct2">—</span> vs <span data-draw="num" data-source="metric_pct" data-field="lr" data-where="key=dropout_recall" data-fmt="pct2">—</span> dropout recall). <b>Logistic Regression</b> raises fewer false alarms (<span data-draw="num" data-source="metric_pct" data-field="lr" data-where="key=dropout_precision" data-fmt="pct2">—</span> vs <span data-draw="num" data-source="metric_pct" data-field="rf" data-where="key=dropout_precision" data-fmt="pct2">—</span> dropout precision) and has the higher macro F1 (<span data-draw="num" data-source="model_metrics" data-field="lr" data-where="key=macro_f1" data-fmt="dec4">—</span> vs <span data-draw="num" data-source="model_metrics" data-field="rf" data-where="key=macro_f1" data-fmt="dec4">—</span>).</p>
+    <p class="rd-lede"><b>A decision-support tool for academic advisors.</b> It helps you identify students who may benefit from additional support. Its machine learning predictions are informational: they support, not replace, your professional judgment, and they <b>do not guarantee any student’s outcome</b>. You make the final decision. Behind it, our two models make a clear tradeoff. <b>Random Forest</b> finds more of the students who eventually dropped out (<span data-draw="num" data-source="metric_pct" data-field="rf" data-where="key=dropout_recall" data-fmt="pct2">—</span> vs <span data-draw="num" data-source="metric_pct" data-field="lr" data-where="key=dropout_recall" data-fmt="pct2">—</span> dropout recall). <b>Logistic Regression</b> raises fewer false alarms (<span data-draw="num" data-source="metric_pct" data-field="lr" data-where="key=dropout_precision" data-fmt="pct2">—</span> vs <span data-draw="num" data-source="metric_pct" data-field="rf" data-where="key=dropout_precision" data-fmt="pct2">—</span> dropout precision) and has the higher macro F1 (<span data-draw="num" data-source="model_metrics" data-field="lr" data-where="key=macro_f1" data-fmt="dec4">—</span> vs <span data-draw="num" data-source="model_metrics" data-field="rf" data-where="key=macro_f1" data-fmt="dec4">—</span>).</p>
     <div class="rd-scope">
       <span class="rd-pill"><b>Model results:</b> 5-fold cross-validation, training set n = <span data-draw="num" data-source="facts" data-field="value" data-where="key=train" data-fmt="int">—</span></span>
       <span class="rd-pill rd-pill-val"><b>Validation results:</b> selected model, validation set n = <span data-draw="num" data-source="val_summary" data-field="total" data-fmt="int">—</span></span>
@@ -217,16 +239,138 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
   </header>
 
   <nav class="rd-tabs" role="tablist" aria-label="Dashboard sections" id="tabs">
-    <button class="rd-tab" role="tab" data-tab="overview" aria-selected="true"><span class="rd-num">1</span>Student outcomes</button>
-    <button class="rd-tab" role="tab" data-tab="models" aria-selected="false"><span class="rd-num">2</span>Model comparison</button>
-    <button class="rd-tab" role="tab" data-tab="validation" aria-selected="false"><span class="rd-num">3</span>Validation check</button>
-    <button class="rd-tab" role="tab" data-tab="indicators" aria-selected="false"><span class="rd-num">4</span>What the model looks at</button>
-    <button class="rd-tab" role="tab" data-tab="playbook" aria-selected="false"><span class="rd-num">5</span>Advisor playbook</button>
-    <button class="rd-tab" role="tab" data-tab="about" aria-selected="false"><span class="rd-num">6</span>Data &amp; limits</button>
+    <button class="rd-tab" role="tab" data-tab="guide" aria-selected="true"><span class="rd-num">1</span>Start here</button>
+    <button class="rd-tab" role="tab" data-tab="overview" aria-selected="false"><span class="rd-num">2</span>Student outcomes</button>
+    <button class="rd-tab" role="tab" data-tab="models" aria-selected="false"><span class="rd-num">3</span>Model performance</button>
+    <button class="rd-tab" role="tab" data-tab="validation" aria-selected="false"><span class="rd-num">4</span>Validation check</button>
+    <button class="rd-tab" role="tab" data-tab="indicators" aria-selected="false"><span class="rd-num">5</span>What the model looks at</button>
+    <button class="rd-tab" role="tab" data-tab="playbook" aria-selected="false"><span class="rd-num">6</span>Advisor playbook</button>
+    <button class="rd-tab" role="tab" data-tab="about" aria-selected="false"><span class="rd-num">7</span>Data &amp; limits</button>
   </nav>
 
-  <!-- 1 OVERVIEW -->
-  <section class="rd-section" id="overview" role="tabpanel">
+  <!-- 1 ADVISOR GUIDE -->
+  <section class="rd-section" id="guide" role="tabpanel">
+    <div>
+      <h2 class="rd-h2">Start here: how an advisor can use this dashboard</h2>
+      <p class="rd-sub">This is a <b>decision-support</b> tool, not an automated decision-maker. It helps you spot students who <i>may</i> benefit from additional support. The model offers information, and you decide what, if anything, to do.</p>
+    </div>
+
+    <div class="rd-q3" id="three-questions">
+      <div class="rd-card rd-q" id="q-predict">
+        <div class="rd-q-num">1</div>
+        <h3 class="rd-h3">What outcome does the model predict?</h3>
+        <p class="rd-sub">What a Dropout, Enrolled or Graduate prediction means, and how often each was right for past students.</p>
+        <button type="button" class="rd-goto" data-goto="guide-predict">See predictions ↓</button>
+      </div>
+      <div class="rd-card rd-q" id="q-explain">
+        <div class="rd-q-num">2</div>
+        <h3 class="rd-h3">What information helps explain a prediction?</h3>
+        <p class="rd-sub">The academic indicators the model relies on most, in plain language, and what to look at in a student’s record.</p>
+        <button type="button" class="rd-goto" data-goto="guide-explain">See indicators ↓</button>
+      </div>
+      <div class="rd-card rd-q" id="q-support">
+        <div class="rd-q-num">3</div>
+        <h3 class="rd-h3">What support options could I consider?</h3>
+        <p class="rd-sub">Possible options to discuss with a student. These are suggestions, not required interventions.</p>
+        <button type="button" class="rd-goto" data-goto="guide-support">See support options ↓</button>
+      </div>
+    </div>
+
+    <div class="rd-limits" id="limits-box">
+      <h3 class="rd-h3">Before you act: what the model can and cannot tell you</h3>
+      <ul class="rd-list">
+        <li><b>Predictions are not guaranteed outcomes.</b> A prediction describes what happened to past students with similar records. It does not decide or guarantee what will happen to this student.</li>
+        <li><b>The model finds patterns, not causes.</b> It does not know why a student is struggling, and the indicators below are not causes of dropout.</li>
+        <li><b>Some predictions are wrong.</b> For the 885 validation students, the model got <span data-draw="num" data-source="val_summary" data-field="incorrect" data-fmt="int">—</span> of <span data-draw="num" data-source="val_summary" data-field="total" data-fmt="int">—</span> outcomes wrong.</li>
+        <li><b>Individual circumstances come first.</b> Talk with the student and consider their situation before deciding on any support.</li>
+        <li><b>Timing matters.</b> The model leans on second-semester records, so it is not an early-warning tool for incoming students.</li>
+      </ul>
+      <p class="rd-decide"><b>The advisor, not the model, makes the final decision.</b></p>
+    </div>
+
+    <div id="guide-predict">
+      <h3 class="rd-h2">1 · What the model predicts</h3>
+      <p class="rd-sub"><span class="rd-tag rd-tag-val">Validation set · n = 885</span>The selected Logistic Regression predicts one of three outcomes. Each card shows how often that prediction matched what really happened for 885 past students the model had not seen during training.</p>
+    </div>
+    <div class="rd-preds">
+      <div class="rd-card rd-pred" id="pred-dropout">
+        <div class="rd-pred-head"><span class="rd-sw" data-outcome="Dropout"></span>Predicted: Dropout</div>
+        <p class="rd-p">The student’s records look like those of past students who dropped out.</p>
+        <div class="rd-pred-stat"><span class="rd-big2" data-draw="num" data-source="val_pred" data-field="matched" data-where="predicted=Dropout" data-fmt="int">—</span> of <span data-draw="num" data-source="val_pred" data-field="n" data-where="predicted=Dropout" data-fmt="int">—</span> <span class="rd-sub">students with this prediction did drop out</span></div>
+        <p class="rd-sub"><span data-draw="num" data-source="val_pred" data-field="not_matched" data-where="predicted=Dropout" data-fmt="int">—</span> did not (<span data-draw="num" data-source="val_pred" data-field="actual_enrolled" data-where="predicted=Dropout" data-fmt="int">—</span> were still enrolled, <span data-draw="num" data-source="val_pred" data-field="actual_graduate" data-where="predicted=Dropout" data-fmt="int">—</span> graduated).</p>
+        <p class="rd-pred-use"><b>A reasonable use:</b> a prompt to reach out and talk with the student, not a conclusion about them.</p>
+      </div>
+      <div class="rd-card rd-pred" id="pred-enrolled">
+        <div class="rd-pred-head"><span class="rd-sw" data-outcome="Enrolled"></span>Predicted: Enrolled</div>
+        <p class="rd-p">The student’s records look like those of past students who were still enrolled, rather than graduated or dropped out.</p>
+        <div class="rd-pred-stat"><span class="rd-big2" data-draw="num" data-source="val_pred" data-field="matched" data-where="predicted=Enrolled" data-fmt="int">—</span> of <span data-draw="num" data-source="val_pred" data-field="n" data-where="predicted=Enrolled" data-fmt="int">—</span> <span class="rd-sub">students with this prediction were still enrolled</span></div>
+        <p class="rd-sub"><span data-draw="num" data-source="val_pred" data-field="actual_dropout" data-where="predicted=Enrolled" data-fmt="int">—</span> of them dropped out and <span data-draw="num" data-source="val_pred" data-field="actual_graduate" data-where="predicted=Enrolled" data-fmt="int">—</span> graduated.</p>
+        <p class="rd-pred-use"><b>A reasonable use:</b> worth a closer look at course progress. Many students who dropped out but were not flagged received this prediction.</p>
+      </div>
+      <div class="rd-card rd-pred" id="pred-graduate">
+        <div class="rd-pred-head"><span class="rd-sw" data-outcome="Graduate"></span>Predicted: Graduate</div>
+        <p class="rd-p">The student’s records look like those of past students who graduated.</p>
+        <div class="rd-pred-stat"><span class="rd-big2" data-draw="num" data-source="val_pred" data-field="matched" data-where="predicted=Graduate" data-fmt="int">—</span> of <span data-draw="num" data-source="val_pred" data-field="n" data-where="predicted=Graduate" data-fmt="int">—</span> <span class="rd-sub">students with this prediction did graduate</span></div>
+        <p class="rd-sub"><span data-draw="num" data-source="val_pred" data-field="actual_dropout" data-where="predicted=Graduate" data-fmt="int">—</span> of them dropped out and <span data-draw="num" data-source="val_pred" data-field="actual_enrolled" data-where="predicted=Graduate" data-fmt="int">—</span> were still enrolled.</p>
+        <p class="rd-pred-use"><b>A reasonable use:</b> no extra flag, but keep your usual check-ins. A Graduate prediction is not a guarantee.</p>
+      </div>
+    </div>
+
+    <div id="guide-explain">
+      <h3 class="rd-h2">2 · Information that may help explain a prediction</h3>
+      <p class="rd-sub">These are the indicators the model relies on most (rank from permutation importance, validation set n = 885). They show <b>what the model pays attention to, not what causes dropout</b>. Looking at them in a student’s own record may help you understand where a prediction comes from.</p>
+    </div>
+    <div class="rd-card" id="card-explain">
+      <div class="rd-table-wrap">
+        <table class="rd-table rd-explain">
+          <thead><tr><th>Indicator</th><th>How it relates to outcomes (past students)</th><th>What you could look at</th></tr></thead>
+          <tbody>
+            <tr><td><b>Courses passed in the second semester</b><div class="rd-feat-code">Rank 1</div></td><td>The indicator the model relies on most, by a wide margin. Importance scores do not show direction, so read it alongside the student’s actual record.</td><td>How many enrolled courses the student passed this term.</td></tr>
+            <tr><td><b>Share of first-semester courses passed</b><div class="rd-feat-code">Rank 2 · approval rate</div></td><td>Courses passed ÷ courses enrolled in the first semester. On average, students who dropped out passed <span data-draw="num" data-source="approval_pct" data-field="pct" data-where="outcome=Dropout" data-fmt="pct1">—</span> of their first-semester courses, compared with <span data-draw="num" data-source="approval_pct" data-field="pct" data-where="outcome=Enrolled" data-fmt="pct1">—</span> for students still enrolled and <span data-draw="num" data-source="approval_pct" data-field="pct" data-where="outcome=Graduate" data-fmt="pct1">—</span> for graduates (n = 4,244).</td><td>Which first-semester courses were not passed, and whether that pattern continued.</td></tr>
+            <tr><td><b>Courses enrolled in during the second semester</b><div class="rd-feat-code">Rank 3</div></td><td>Course load is one of the patterns the model uses. A lighter or heavier load alone says little about any one student.</td><td>Whether the student’s course load changed, and why.</td></tr>
+            <tr><td><b>Whether tuition payments are current</b><div class="rd-feat-code">Rank 4</div></td><td><span data-draw="num" data-source="tuition" data-field="dropout_rate" data-row="0" data-fmt="pct1">—</span> of students whose tuition was not up to date dropped out, compared with <span data-draw="num" data-source="tuition" data-field="dropout_rate" data-row="1" data-fmt="pct1">—</span> of those up to date (full dataset). This is an association. Financial strain may affect both.</td><td>Whether financial concerns are part of the student’s situation, handled with care.</td></tr>
+            <tr><td><b>Assessments attempted in the second semester</b><div class="rd-feat-code">Rank 5</div></td><td>One of the patterns the model uses. On its own it says nothing about why a student is or isn’t attempting assessments.</td><td>Whether the student is sitting exams and turning in work.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="rd-sub">See the full ranking and scores in <button type="button" class="rd-goto rd-goto-inline" data-goto="indicators">What the model looks at</button>.</p>
+    </div>
+
+    <div id="guide-support">
+      <h3 class="rd-h2">3 · Possible support options to consider</h3>
+      <p class="rd-sub">When a student may be at risk, these are options an advisor might consider. <b>They are suggestions, not mandatory interventions.</b> The model does not know which option, if any, a particular student needs. That comes from talking with the student.</p>
+    </div>
+    <div class="rd-supports">
+      <div class="rd-card rd-support" id="opt-tutoring">
+        <div class="rd-support-icon" aria-hidden="true">✎</div>
+        <h3 class="rd-h3">Academic tutoring</h3>
+        <p class="rd-sub"><b>May be worth discussing when</b> the student is passing few of their courses or struggling in specific subjects.</p>
+        <p class="rd-sub rd-related">Related indicators: courses passed, approval rate</p>
+      </div>
+      <div class="rd-card rd-support" id="opt-advising">
+        <div class="rd-support-icon" aria-hidden="true">☰</div>
+        <h3 class="rd-h3">Academic advising</h3>
+        <p class="rd-sub"><b>May be worth discussing when</b> course load, course choices or progress toward the degree seem off track.</p>
+        <p class="rd-sub rd-related">Related indicators: courses enrolled, courses passed</p>
+      </div>
+      <div class="rd-card rd-support" id="opt-finaid">
+        <div class="rd-support-icon" aria-hidden="true">$</div>
+        <h3 class="rd-h3">Financial aid resources</h3>
+        <p class="rd-sub"><b>May be worth mentioning when</b> the student raises financial concerns or tuition payments are behind. Offer this as information, not an assumption.</p>
+        <p class="rd-sub rd-related">Related indicator: tuition up to date</p>
+      </div>
+      <div class="rd-card rd-support" id="opt-additional">
+        <div class="rd-support-icon" aria-hidden="true">+</div>
+        <h3 class="rd-h3">Additional academic support</h3>
+        <p class="rd-sub"><b>May be worth discussing when</b> the student is attempting fewer assessments or seems disengaged. Examples include study-skills help or campus support services.</p>
+        <p class="rd-sub rd-related">Related indicator: assessments attempted</p>
+      </div>
+    </div>
+    <p class="rd-decide" id="guide-final"><b>You make the final decision.</b> Use these options alongside your professional judgment and what you know about the student. For broader ideas, see the <button type="button" class="rd-goto rd-goto-inline" data-goto="playbook">Advisor playbook</button>.</p>
+  </section>
+
+  <!-- 2 OVERVIEW -->
+  <section class="rd-section" id="overview" role="tabpanel" hidden>
     <div>
       <h2 class="rd-h2">How students’ programs ended</h2>
       <p class="rd-sub"><span class="rd-tag rd-tag-desc">Descriptive</span>All 4,424 student records in the UCI dataset (cohorts 2008/09–2018/19). These are actual outcomes, not predictions.</p>
@@ -308,7 +452,7 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
     <div class="rd-models" id="model-cards">
       <div class="rd-card rd-model" data-model="lr" id="card-lr">
         <div class="rd-model-name"><span class="rd-sw" data-model-color="lr"></span>Logistic Regression<span class="rd-badge">Team’s selected model</span></div>
-        <p class="rd-sub">Interpretable baseline. 20 features chosen by univariate selection, with class weights balanced across outcomes.</p>
+        <p class="rd-sub">Preferred model, based on macro F1. Interpretable, with 20 features chosen by univariate selection, with class weights balanced across outcomes.</p>
         <dl class="rd-kv">
           <dt>Macro F1</dt><dd class="rd-strong" data-draw="num" data-source="model_metrics" data-field="lr" data-where="key=macro_f1" data-fmt="dec4">—</dd>
           <dt>Accuracy</dt><dd data-draw="num" data-source="metric_pct" data-field="lr" data-where="key=accuracy" data-fmt="pct2">—</dd>
@@ -489,11 +633,12 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
     <div>
       <h2 class="rd-h2">How an advisor could use these findings</h2>
       <p class="rd-sub">Recommendations based on the patterns and model results in this dashboard. A model flag should start a conversation. It should never decide a student’s path.</p>
+      <p class="rd-sub"><b>These are ideas to consider, not required steps.</b> Advisors decide what fits each student.</p>
       <p class="rd-sub"><b>Timing:</b> use model flags once second-semester records are available. Before that, rely on advisors’ usual first-semester check-ins rather than the model.</p>
     </div>
     <div class="rd-recs">
       <div class="rd-card rd-rec" id="rec-1">
-        <h3 class="rd-h3"><span class="rd-step">1</span>Make first-year course progress a standing checkpoint</h3>
+        <h3 class="rd-h3"><span class="rd-step">1</span>Consider first-year course progress as a regular checkpoint</h3>
         <ul>
           <li>After each of the first two semesters, review how many enrolled courses each advisee passed and attempted.</li>
           <li>Prioritize students who passed a low share of their courses or who stopped attempting assessments.</li>
@@ -501,7 +646,7 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
         <p class="rd-why">Why: on average, students who dropped out passed <span data-draw="num" data-source="approval_pct" data-field="pct" data-where="outcome=Dropout" data-fmt="pct1">—</span> of first-semester courses, vs <span data-draw="num" data-source="approval_pct" data-field="pct" data-where="outcome=Graduate" data-fmt="pct1">—</span> for graduates. Four of the model’s top five indicators are about course progress.</p>
       </div>
       <div class="rd-card rd-rec" id="rec-2">
-        <h3 class="rd-h3"><span class="rd-step">2</span>Treat tuition status as a cue to connect, not a judgment</h3>
+        <h3 class="rd-h3"><span class="rd-step">2</span>Consider tuition status a cue to connect, not a judgment</h3>
         <ul>
           <li>When a student’s tuition is behind, offer a warm referral to financial aid or emergency-grant resources.</li>
           <li>Coordinate with the bursar’s office so outreach comes early and stays supportive.</li>
@@ -509,7 +654,7 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
         <p class="rd-why">Why: <span data-draw="num" data-source="tuition" data-field="dropout_rate" data-row="0" data-fmt="pct1">—</span> of students whose tuition was not up to date dropped out (derived estimate: n ≈ <span data-draw="num" data-source="tuition" data-field="students" data-row="0" data-fmt="int">—</span>), vs <span data-draw="num" data-source="tuition" data-field="dropout_rate" data-row="1" data-fmt="pct1">—</span> of those up to date (derived estimate: n ≈ <span data-draw="num" data-source="tuition" data-field="students" data-row="1" data-fmt="int">—</span>). This is an association, so support should address the student’s situation, not the payment alone.</p>
       </div>
       <div class="rd-card rd-rec" id="rec-3">
-        <h3 class="rd-h3"><span class="rd-step">3</span>Match the screening approach to your capacity</h3>
+        <h3 class="rd-h3"><span class="rd-step">3</span>Consider matching the screening approach to your capacity</h3>
         <ul>
           <li><b>Light-touch outreach</b> (emails, tutoring invitations) is cheap, so a wide net like Random Forest’s catches more students: about <span data-draw="num" data-source="per100" data-field="rf" data-where="view=recall" data-fmt="int">—</span> of every 100 eventual dropouts.</li>
           <li><b>Intensive support</b> (one-on-one meetings, case management) is costly, so precision like Logistic Regression’s matters: about <span data-draw="num" data-source="per100" data-field="lr" data-where="view=precision" data-fmt="int">—</span> of every 100 flagged students did drop out.</li>
@@ -527,7 +672,7 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
         <p class="rd-why">Why: the models predict likely outcomes from past records. They do not explain why a student is struggling.</p>
       </div>
       <div class="rd-card rd-rec" id="rec-5">
-        <h3 class="rd-h3"><span class="rd-step">5</span>Track whether outreach helps</h3>
+        <h3 class="rd-h3"><span class="rd-step">5</span>Consider tracking whether outreach helps</h3>
         <ul>
           <li>Record which students received support and what happened next, so the office can learn which interventions work.</li>
           <li>Review whether flags fall unevenly on particular student groups before relying on them widely. The team lists a fairness review as future work.</li>
@@ -558,6 +703,8 @@ body { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-b
       <div class="rd-card" id="card-limits">
         <h3 class="rd-h3">What this does NOT show</h3>
         <ul class="rd-list">
+          <li><b>Guaranteed outcomes.</b> A prediction is not a certainty. Some predictions are wrong: <span data-draw="num" data-source="val_summary" data-field="incorrect" data-fmt="int">—</span> of the <span data-draw="num" data-source="val_summary" data-field="total" data-fmt="int">—</span> validation students were misclassified.</li>
+          <li><b>Decisions.</b> The dashboard supports advisors. It does not decide which students get support or what kind. Advisors should consider each student’s individual circumstances.</li>
           <li><b>Causes.</b> The indicators predict outcomes. They don’t explain them, and changing one won’t necessarily change a student’s path.</li>
           <li><b>Early warning for incoming students.</b> The model leans most on second-semester records, and no version using only earlier information was evaluated.</li>
           <li><b>Whether intervention works.</b> Nothing here measures the effect of advising, tutoring, or aid.</li>
@@ -1190,6 +1337,35 @@ dash.draw('importanceChart', (el) => {
     .style('stroke', 'var(--color-fg)').style('stroke-width', 1.25).style('opacity', 0.6);
   g.append('text').attr('class', 'rd-lbl').attr('x', (d) => x(d.drop + d.sd) + 6).attr('y', by + bh / 2).attr('dy', '0.35em').text((d) => d.drop.toFixed(4));
 });
+
+// ===== Advisor guide =====
+dash.calc('val_pred', {
+  inputs: ['val_groups'],
+  title: 'Validation set: actual outcomes by predicted outcome',
+  description: 'For each predicted outcome, how many of the 885 validation students had each actual outcome (the columns of the actual-vs-predicted table).',
+  fn: (val_groups) => {
+    const all = val_groups.filter((r) => r.group_id === 'g0');
+    return ['Dropout', 'Enrolled', 'Graduate'].map((p) => {
+      const c = (a) => { const r = all.find((x) => x.actual === a && x.predicted === p); return r ? r.students : 0; };
+      const n = c('Dropout') + c('Enrolled') + c('Graduate');
+      return { predicted: p, n, matched: c(p), not_matched: n - c(p), actual_dropout: c('Dropout'), actual_enrolled: c('Enrolled'), actual_graduate: c('Graduate') };
+    });
+  }
+});
+
+// Buttons that jump to a tab or to a part of the guide
+document.querySelectorAll('.rd [data-goto]').forEach((b) => b.addEventListener('click', () => {
+  const id = b.getAttribute('data-goto');
+  const tab = document.querySelector('.rd-tab[data-tab="' + id + '"]');
+  if (tab) {
+    tab.click();
+    const nav = document.getElementById('tabs');
+    if (nav && nav.scrollIntoView) nav.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
+  const el = document.getElementById(id);
+  if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}));
 </script>
 <script>
 (function () {
