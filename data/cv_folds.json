@@ -1,0 +1,36 @@
+{
+ "title": "Macro F1 by CV fold",
+ "description": "Team 09 notebook, cell 33: the printed paired macro F1 table on the same 5 stratified folds of the training set (n = 2,654).",
+ "rows": [
+  {
+   "fold": 1,
+   "lr": 0.6805,
+   "rf": 0.6551,
+   "diff": -0.0254
+  },
+  {
+   "fold": 2,
+   "lr": 0.6997,
+   "rf": 0.6871,
+   "diff": -0.0126
+  },
+  {
+   "fold": 3,
+   "lr": 0.7181,
+   "rf": 0.6795,
+   "diff": -0.0386
+  },
+  {
+   "fold": 4,
+   "lr": 0.6871,
+   "rf": 0.6997,
+   "diff": 0.0126
+  },
+  {
+   "fold": 5,
+   "lr": 0.728,
+   "rf": 0.7022,
+   "diff": -0.0258
+  }
+ ]
+}

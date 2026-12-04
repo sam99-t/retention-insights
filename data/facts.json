@@ -1,0 +1,56 @@
+{
+ "title": "Dataset and split facts",
+ "description": "Team 09 notebook cells 4, 15, 16, 18, 29; poster Methodology. Data: UCI 'Predict Students' Dropout and Academic Success' (Realinho et al., 2021), cohorts 2008/09–2018/19.",
+ "rows": [
+  {
+   "key": "total",
+   "label": "Student records",
+   "value": 4424
+  },
+  {
+   "key": "features",
+   "label": "Original features",
+   "value": 36
+  },
+  {
+   "key": "engineered",
+   "label": "Engineered features",
+   "value": 2
+  },
+  {
+   "key": "train",
+   "label": "Training set (60%)",
+   "value": 2654
+  },
+  {
+   "key": "val",
+   "label": "Validation set (20%)",
+   "value": 885
+  },
+  {
+   "key": "test",
+   "label": "Locked test set (20%, not used)",
+   "value": 885
+  },
+  {
+   "key": "zero_enroll",
+   "label": "Students with zero first-semester enrollment",
+   "value": 180
+  },
+  {
+   "key": "zero_enroll_pct",
+   "label": "Share with undefined approval rate (%)",
+   "value": 4.07
+  },
+  {
+   "key": "rf_configs",
+   "label": "Random Forest configurations tested",
+   "value": 18
+  },
+  {
+   "key": "folds",
+   "label": "Cross-validation folds",
+   "value": 5
+  }
+ ]
+}

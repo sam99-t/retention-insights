@@ -1,0 +1,27 @@
+{
+ "title": "Macro F1 mean, SD and fold range",
+ "description": "Team 09 notebook, cell 33; matches the poster. Range = mean ± 1.96 × fold SD, a descriptive range across folds, not a formal confidence interval. (p2p_results.json reports a t-based LR range of 0.6776–0.7277.)",
+ "rows": [
+  {
+   "model": "Logistic Regression",
+   "mean": 0.7027,
+   "sd": 0.0202,
+   "lo": 0.6631,
+   "hi": 0.7422
+  },
+  {
+   "model": "Random Forest",
+   "mean": 0.6847,
+   "sd": 0.019,
+   "lo": 0.6475,
+   "hi": 0.7219
+  },
+  {
+   "model": "Paired difference (RF − LR)",
+   "mean": -0.018,
+   "sd": 0.0194,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}

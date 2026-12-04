@@ -1,0 +1,76 @@
+{
+ "title": "Permutation importance, top 10 (validation)",
+ "description": "Drop in validation macro F1 when each feature is shuffled (mean and SD over 10 repeats), copied unchanged from p2p_results.json. Validation set, n = 885.",
+ "rows": [
+  {
+   "rank": 1,
+   "feature": "Curricular units 2nd sem (approved)",
+   "plain": "Courses passed in the second semester",
+   "drop": 0.2067,
+   "sd": 0.0121
+  },
+  {
+   "rank": 2,
+   "feature": "First Semester Approval Rate",
+   "plain": "Share of first-semester courses passed (team-engineered)",
+   "drop": 0.0761,
+   "sd": 0.0063
+  },
+  {
+   "rank": 3,
+   "feature": "Curricular units 2nd sem (enrolled)",
+   "plain": "Courses enrolled in during the second semester",
+   "drop": 0.0525,
+   "sd": 0.0091
+  },
+  {
+   "rank": 4,
+   "feature": "Tuition fees up to date",
+   "plain": "Whether tuition payments are current",
+   "drop": 0.0475,
+   "sd": 0.0081
+  },
+  {
+   "rank": 5,
+   "feature": "Curricular units 2nd sem (evaluations)",
+   "plain": "Assessments attempted in the second semester",
+   "drop": 0.0306,
+   "sd": 0.0116
+  },
+  {
+   "rank": 6,
+   "feature": "Curricular units 2nd sem (grade)",
+   "plain": "Average second-semester grade",
+   "drop": 0.0273,
+   "sd": 0.0076
+  },
+  {
+   "rank": 7,
+   "feature": "Curricular units 1st sem (approved)",
+   "plain": "Courses passed in the first semester",
+   "drop": 0.0178,
+   "sd": 0.0052
+  },
+  {
+   "rank": 8,
+   "feature": "Course",
+   "plain": "Program of study",
+   "drop": 0.0067,
+   "sd": 0.002
+  },
+  {
+   "rank": 9,
+   "feature": "Mother's occupation",
+   "plain": "Mother's occupation category",
+   "drop": 0.0061,
+   "sd": 0.0033
+  },
+  {
+   "rank": 10,
+   "feature": "Age at enrollment",
+   "plain": "Age when the student enrolled",
+   "drop": 0.0042,
+   "sd": 0.0031
+  }
+ ]
+}

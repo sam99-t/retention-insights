@@ -1,0 +1,36 @@
+{
+ "title": "Approval-rate ablation",
+ "description": "Team 09 notebook, cell 32: Logistic Regression (k = 20) with vs. without First Semester Approval Rate, same 5 folds, training set n = 2,654.",
+ "rows": [
+  {
+   "fold": 1,
+   "with": 0.6805,
+   "without": 0.6832,
+   "diff": -0.0028
+  },
+  {
+   "fold": 2,
+   "with": 0.6997,
+   "without": 0.7008,
+   "diff": -0.0011
+  },
+  {
+   "fold": 3,
+   "with": 0.7181,
+   "without": 0.7256,
+   "diff": -0.0075
+  },
+  {
+   "fold": 4,
+   "with": 0.6871,
+   "without": 0.6894,
+   "diff": -0.0024
+  },
+  {
+   "fold": 5,
+   "with": 0.728,
+   "without": 0.7264,
+   "diff": 0.0016
+  }
+ ]
+}

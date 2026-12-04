@@ -1,0 +1,21 @@
+{
+ "title": "Academic signals by outcome",
+ "description": "Team 09 notebook, cell 12 (mean First Semester Approval Rate by outcome; excludes 180 students with zero first-semester enrollment, n = 4,244) and cell 7 (mean first-semester grade by outcome, n = 4,424).",
+ "rows": [
+  {
+   "outcome": "Dropout",
+   "approval_rate": 0.406,
+   "grade_1st_sem": 7.26
+  },
+  {
+   "outcome": "Enrolled",
+   "approval_rate": 0.714,
+   "grade_1st_sem": 11.13
+  },
+  {
+   "outcome": "Graduate",
+   "approval_rate": 0.935,
+   "grade_1st_sem": 12.64
+  }
+ ]
+}

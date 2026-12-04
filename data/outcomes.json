@@ -1,0 +1,21 @@
+{
+ "title": "Student outcomes (n = 4,424)",
+ "description": "Team 09 notebook, cell 4 (value counts of the target). Full dataset, n = 4,424. The poster prints 49.92 / 32.14 / 17.94%; the counts here are the notebook's.",
+ "rows": [
+  {
+   "outcome": "Graduate",
+   "students": 2209,
+   "pct": 49.93
+  },
+  {
+   "outcome": "Dropout",
+   "students": 1421,
+   "pct": 32.12
+  },
+  {
+   "outcome": "Enrolled",
+   "students": 794,
+   "pct": 17.95
+  }
+ ]
+}
